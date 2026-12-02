@@ -11,6 +11,8 @@
 //     note: "Rode a 40-point day from the RB2 slot." },
 
 const TOP_SCORERS = [
+  { week: 12, team: "Yinzers", manager: "Christina", points: 211.42,
+    note: "Second-highest score of the season and back-to-back weeks on top. Finished ahead of Mack and Chiz, 211.42 to 199.22." },
   { week: 11, team: "Yinzers", manager: "Christina", points: 134.38,
     note: "The defending champ's second week on top this season. Edged out Circle The Wagons and Lebowski Bowling Team, 134.38 to 132.74." },
   { week: 10, team: "Draft Punk", manager: "Matt", points: 215.06,
@@ -20,7 +22,7 @@ const TOP_SCORERS = [
   { week: 8, team: "Angry Amish", manager: "Robert", points: 156.96,
     note: "Robert's first week on top this season. Edged out Brian's Nifty Team by 0.16, 156.96 to 156.80." },
   { week: 7, team: "Whiskey Tango Foxtrot", manager: "Alan", points: 147.22,
-    note: "Alan's first week on top this season. Edged out In Vrabel we trust, 147.22 to 144.92." },
+    note: "Alan's first week on top this season. Edged out Mack and Chiz, 147.22 to 144.92." },
   { week: 6, team: "Yinzers", manager: "Christina", points: 146.26,
     note: "The defending champ's first week on top this season. Edged out Draft Punk, 146.26 to 142.86." },
   { week: 5, team: "Circle The Wagons", manager: "Jayson", points: 189.94,

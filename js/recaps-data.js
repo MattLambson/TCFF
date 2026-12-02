@@ -9,6 +9,9 @@
 // page, relative to the site root).
 
 const RECAPS = [
+  { date: "2026-12-02", label: "Week 12", title: "Week 12 Results Are In",
+    teaser: "Yinzers post 211.42, the second-highest score of the season, Circle The Wagons wins a ninth straight, and four teams have now clinched playoff spots.",
+    href: "recaps/week-12/recap-week-12.html" },
   { date: "2026-11-24", label: "Week 11", title: "Week 11 Results Are In",
     teaser: "Yinzers post the week's top score with 134.38, Circle The Wagons wins an eighth straight, and Lebowski Bowling Team clinches a playoff spot at 8-3.",
     href: "recaps/week-11/recap-week-11.html" },
