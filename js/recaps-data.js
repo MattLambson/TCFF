@@ -9,6 +9,9 @@
 // page, relative to the site root).
 
 const RECAPS = [
+  { date: "2026-12-08", label: "Week 13", title: "Week 13 Results Are In",
+    teaser: "Mack and Chiz take the top score with 135.82, Circle The Wagons wins a tenth straight, Mr. Jackson if you're nasty wins by 0.02, and all eight playoff spots are set.",
+    href: "recaps/week-13/recap-week-13.html" },
   { date: "2026-12-02", label: "Week 12", title: "Week 12 Results Are In",
     teaser: "Yinzers post 211.42, the second-highest score of the season, Circle The Wagons wins a ninth straight, and four teams have now clinched playoff spots.",
     href: "recaps/week-12/recap-week-12.html" },

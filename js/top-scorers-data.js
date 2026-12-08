@@ -11,6 +11,8 @@
 //     note: "Rode a 40-point day from the RB2 slot." },
 
 const TOP_SCORERS = [
+  { week: 13, team: "Mack and Chiz", manager: "Adam", points: 135.82,
+    note: "Adam's first week on top this season, in a head-to-head with the runner-up. Edged out Lebowski Bowling Team, 135.82 to 134.66." },
   { week: 12, team: "Yinzers", manager: "Christina", points: 211.42,
     note: "Second-highest score of the season and back-to-back weeks on top. Finished ahead of Mack and Chiz, 211.42 to 199.22." },
   { week: 11, team: "Yinzers", manager: "Christina", points: 134.38,
